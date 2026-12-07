@@ -1,0 +1,1 @@
+NVIDIA driver (nvidia-smi)|file:nvidia-smi.exe|url:https://www.nvidia.com/Download/index.aspx
